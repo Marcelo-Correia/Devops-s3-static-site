@@ -1,6 +1,22 @@
 .component-app {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
+  align-items: center;
   height: 100%;
+}
+
+.app-title {
+  color: #fff;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  margin: 0.5rem 0;
+  text-align: center;
+}
+
+.calculator-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
 }
